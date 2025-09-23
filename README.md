@@ -30,21 +30,28 @@ The library consists of several key files:
 ## Usage Examples
 
 ### Basic Arithmetic
-
+```
 #include "mznum/qdbl_t.h"
+
 // Create quad-double values 
-qdbl_t a = 1.0; qdbl_t b = 3.0; qdbl_t c = 7.0;
+qdbl_t a = 1.0;
+qdbl_t b = 3.0;
+qdbl_t c = 7.0;
+
 // Perform high-precision calculations 
 qdbl_t result = (a / b) + (b / c);
+
 // Output result 
-stdcout << "Result: " << result << stdendl;
+std::cout << "Result: " << result << std::endl;
+```
 
 ### Computing Pi with High Precision
-
+```
 #include "mznum/qdbl_t.h" 
 #include <iostream>
 qdbl_t compute_pi(int terms) 
-{ 
+{
+
     qdbl_t pi = 0.0; 
     qdbl_t term = 1.0; 
     int sign = 1;
@@ -60,7 +67,7 @@ int main() {
     stdcout << "Pi ≈ " << pi << stdendl; 
     return 0; 
 }
-
+```
 ## Installation
 
 MZNum is a header-based library with some implementation files. To use it in your project:
